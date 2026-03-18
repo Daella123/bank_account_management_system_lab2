@@ -3,12 +3,12 @@ package org.example.model;
 import org.example.model.Customer;
 
 public class RegularCustomer extends Customer {
-    
+
     public RegularCustomer(String name, int age, String contact, String address) {
 
         super(name, age, contact, address);
     }
-    
+
     @Override
     public void displayCustomerDetails() {
         System.out.println("Customer ID: " + getCustomerId());
@@ -18,9 +18,10 @@ public class RegularCustomer extends Customer {
         System.out.println("Address: " + getAddress());
         System.out.println("Type: " + getCustomerType());
     }
-    
+
     @Override
     public String getCustomerType() {
         return "Regular";
     }
+
 }
