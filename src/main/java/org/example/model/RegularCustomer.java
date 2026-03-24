@@ -2,7 +2,17 @@ package org.example.model;
 
 import org.example.model.Customer;
 
+/**
+ * A regular customer that has zero priviledges
+ */
 public class RegularCustomer extends Customer {
+    /**
+     *
+     * @param name
+     * @param age
+     * @param contact
+     * @param address
+     */
 
     public RegularCustomer(String name, int age, String contact, String address) {
 

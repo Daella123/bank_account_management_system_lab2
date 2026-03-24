@@ -180,7 +180,7 @@ public class ExceptionTest {
         assertThrows(IllegalArgumentException.class,
                 () -> ValidationUtils.validateName("John3", "Customer Name"));
         assertThrows(IllegalArgumentException.class,
-                () -> ValidationUtils.validateName("John Doe", "Customer Name"));
+                () -> ValidationUtils.validateName("123", "Customer Name"));
     }
 
     @Test

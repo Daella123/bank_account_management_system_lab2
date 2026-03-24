@@ -2,6 +2,13 @@ package org.example.model;
 
 import org.example.model.Customer;
 
+/**
+ * A premium customer that supports minimum balance 10,000 and has high priorities.
+ * <p>
+ * Default settings: minimumBalance = $10,000.00
+ * Premium customers have their monthly fee waived automatically.
+ * </p>
+ */
 public class PremiumCustomer extends Customer {
     private double minimumBalance;
 

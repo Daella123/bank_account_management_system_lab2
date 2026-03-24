@@ -37,6 +37,11 @@ public class ValidationUtils {
         if (name == null || name.isBlank()) {
             throw new IllegalArgumentException(field + " cannot be empty.");
         }
+
+
+        if (!name.matches("[A-Za-z]+(?:[ ]+[A-Za-z]+)*")) {
+            throw new IllegalArgumentException(field + " must contain only letters.");
+        }
     }
 
     /**

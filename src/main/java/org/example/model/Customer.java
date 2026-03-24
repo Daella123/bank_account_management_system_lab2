@@ -1,5 +1,12 @@
 package org.example.model;
 
+/**
+ * Abstract base class representing a customer.
+ * <p>
+ * Holds common fields (customer name, customer age, contact, address) and
+ * provides abstract methods {@link #displayCustomerDetails()} and {@link #getCustomerType()} to be implemented by subclass
+ *  </p>
+ */
 public abstract class Customer {
     private static int customerCounter = 0;
 
